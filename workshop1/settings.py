@@ -37,6 +37,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'accountApp',
+    'appointmentApp',
 ]
 
 MIDDLEWARE = [
@@ -82,6 +84,7 @@ DATABASES = {
 
 # Password validation
 # https://docs.djangoproject.com/en/5.2/ref/settings/#auth-password-validators
+AUTH_USER_MODEL = 'accountApp.User'
 
 AUTH_PASSWORD_VALIDATORS = [
     {
@@ -104,8 +107,9 @@ AUTH_PASSWORD_VALIDATORS = [
 
 LANGUAGE_CODE = 'en-us'
 
-TIME_ZONE = 'UTC+1'
-
+TIME_ZONE = 'Africa/Tunis'
+DATABASES = {'default': {'ENGINE': 'django.db.backends.sqlite3',
+                         'NAME': BASE_DIR / 'chedhly_ben_rejeb.sqlite3'}}
 USE_I18N = True
 
 USE_TZ = True
